@@ -10,15 +10,17 @@ const currency = new Intl.NumberFormat('en-US', {
   maximumFractionDigits: 0,
 })
 
+const withBase = (path: string) => `${import.meta.env.BASE_URL}${path}`
+
 const imageOptions = [
-  { label: 'American Burger', value: '/american%20burger.jpg' },
-  { label: 'Chicken Burger', value: '/chicken%20burger.jpg' },
-  { label: 'Beef Wrap', value: '/beef%20Wrap.jpg' },
-  { label: 'Grand Combo', value: '/grand%20combo.jpg' },
-  { label: 'Grill Mix Platter', value: '/grill%20mix%20platter.jpg' },
-  { label: 'Pizza', value: '/pizza.jpg' },
-  { label: 'Power Bowl', value: '/power%20bowl.jpg' },
-  { label: 'BBQ Chicken Wings & Cheeseburger Platter', value: '/Air%20Fryer%20Recipes%20_%20BBQ%20Chicken%20Wings%20%26%20Cheeseburger%20Platter.jpg' },
+  { label: 'American Burger', value: withBase('american%20burger.jpg') },
+  { label: 'Chicken Burger', value: withBase('chicken%20burger.jpg') },
+  { label: 'Beef Wrap', value: withBase('beef%20Wrap.jpg') },
+  { label: 'Grand Combo', value: withBase('grand%20combo.jpg') },
+  { label: 'Grill Mix Platter', value: withBase('grill%20mix%20platter.jpg') },
+  { label: 'Pizza', value: withBase('pizza.jpg') },
+  { label: 'Power Bowl', value: withBase('power%20bowl.jpg') },
+  { label: 'BBQ Chicken Wings & Cheeseburger Platter', value: withBase('Air%20Fryer%20Recipes%20_%20BBQ%20Chicken%20Wings%20%26%20Cheeseburger%20Platter.jpg') },
 ]
 
 export function MenuPage() {
